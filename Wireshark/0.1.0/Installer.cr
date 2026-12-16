@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 62 wireshark")
+        addGroup(name: "wireshark", gid: 62)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f wireshark")
+        deleteGroup(name: "wireshark")
     end
 
 end

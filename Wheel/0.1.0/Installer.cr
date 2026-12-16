@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 97 wheel")
+        addGroup(name: "wheel", gid: 97)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f wheel")
+        deleteGroup(name: "wheel")
     end
 
 end

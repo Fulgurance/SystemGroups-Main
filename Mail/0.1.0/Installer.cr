@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 34 mail")
+        addGroup(name: "mail", gid: 34)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f mail")
+        deleteGroup(name: "mail")
     end
 
 end

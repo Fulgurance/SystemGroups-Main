@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 15 cdrom")
+        addGroup(name: "cdrom", gid: 15)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f cdrom")
+        deleteGroup(name: "cdrom")
     end
 
 end

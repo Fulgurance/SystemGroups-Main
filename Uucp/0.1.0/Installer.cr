@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 17 uucp")
+        addGroup(name: "uucp", gid: 17)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f uucp")
+        deleteGroup(name: "uucp")
     end
 
 end

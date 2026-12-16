@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 83 ldap")
+        addGroup(name: "ldap", gid: 83)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f ldap")
+        deleteGroup(name: "ldap")
     end
 
 end

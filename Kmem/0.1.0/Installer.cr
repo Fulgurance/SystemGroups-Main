@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 3 kmem")
+        addGroup(name: "kmem", gid: 3)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f kmem")
+        deleteGroup(name: "kmem")
     end
 
 end

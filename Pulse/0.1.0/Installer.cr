@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 171 pulse")
+        addGroup(name: "pulse", gid: 171)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f pulse")
+        deleteGroup(name: "pulse")
     end
 
 end

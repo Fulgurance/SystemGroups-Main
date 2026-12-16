@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 313 flatpak")
+        addGroup(name: "flatpak", gid: 313)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f flatpak")
+        deleteGroup(name: "flatpak")
     end
 
 end

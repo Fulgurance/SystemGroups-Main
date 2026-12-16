@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 6 daemon")
+        addGroup(name: "daemon", gid: 6)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f daemon")
+        deleteGroup(name: "daemon")
     end
 
 end

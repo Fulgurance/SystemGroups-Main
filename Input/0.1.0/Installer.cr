@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 24 input")
+        addGroup(name: "input", gid: 24)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f input")
+        deleteGroup(name: "input")
     end
 
 end

@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 8 disk")
+        addGroup(name: "disk", gid: 8)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f disk")
+        deleteGroup(name: "disk")
     end
 
 end

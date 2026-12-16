@@ -3,13 +3,7 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg #{systemId} -r ism")
-    end
-
-    def uninstall
-        super
-
-        runGroupDelCommand("-f #{systemId}")
+        addGroup(name: "ism", gid: systemId.to_u32, system: true)
     end
 
 end

@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 52 dhcpcd")
+        addGroup(name: "dhcpcd", gid: 52)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f dhcpcd")
+        deleteGroup(name: "dhcpcd")
     end
 
 end

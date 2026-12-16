@@ -4,13 +4,11 @@ class Target < ISM::VirtualSoftware
         super
 
 
-        runGroupAddCommand("-fg 7 floppy")
+        addGroup(name: "floppy", gid: 7)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f floppy")
+        deleteGroup(name: "floppy")
     end
 
 end

@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 86 netdev")
+        addGroup(name: "netdev", gid: 86)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f netdev")
+        deleteGroup(name: "netdev")
     end
 
 end

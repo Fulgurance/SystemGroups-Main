@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 272 plugdev")
+        addGroup(name: "plugdev", gid: 272)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f plugdev")
+        deleteGroup(name: "plugdev")
     end
 
 end

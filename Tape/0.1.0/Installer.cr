@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 4 tape")
+        addGroup(name: "tape", gid: 4)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f tape")
+        deleteGroup(name: "tape")
     end
 
 end

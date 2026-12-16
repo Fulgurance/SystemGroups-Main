@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 12 video")
+        addGroup(name: "video", gid: 12)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f video")
+        deleteGroup(name: "video")
     end
 
 end

@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 275 dnsmasq")
+        addGroup(name: "dnsmasq", gid: 275)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f dnsmasq")
+        deleteGroup(name: "dnsmasq")
     end
 
 end

@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 18 messagebus")
+        addGroup(name: "messagebus", gid: 18)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f messagebus")
+        deleteGroup(name: "messagebus")
     end
 
 end

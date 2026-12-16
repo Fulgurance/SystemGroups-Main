@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 10 dialout")
+        addGroup(name: "dialout", gid: 10)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f dialout")
+        deleteGroup(name: "dialout")
     end
 
 end

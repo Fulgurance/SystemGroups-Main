@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-g 19 lpadmin")
+        addGroup(name: "lpadmin", gid: 19)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f lpadmin")
+        deleteGroup(name: "lpadmin")
     end
 
 end

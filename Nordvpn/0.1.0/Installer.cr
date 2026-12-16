@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 303 nordvpn")
+        addGroup(name: "nordvpn", gid: 303)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f nordvpn")
+        deleteGroup(name: "nordvpn")
     end
 
 end

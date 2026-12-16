@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 13 utmp")
+        addGroup(name: "utmp", gid: 13)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f utmp")
+        deleteGroup(name: "utmp")
     end
 
 end

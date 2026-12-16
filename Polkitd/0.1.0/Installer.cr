@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 27 polkitd")
+        addGroup(name: "polkitd", gid: 27)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f polkitd")
+        deleteGroup(name: "polkitd")
     end
 
 end

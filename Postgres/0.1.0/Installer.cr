@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-g 41 postgres")
+        addGroup(name: "postgres", gid: 41)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f postgres")
+        deleteGroup(name: "postgres")
     end
 
 end

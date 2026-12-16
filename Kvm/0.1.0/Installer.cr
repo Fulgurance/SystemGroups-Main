@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 61 kvm")
+        addGroup(name: "kvm", gid: 61)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f kvm")
+        deleteGroup(name: "kvm")
     end
 
 end

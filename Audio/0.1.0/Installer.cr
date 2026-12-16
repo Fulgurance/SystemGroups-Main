@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 11 audio")
+        addGroup(name: "audio", gid: 11)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f audio")
+        deleteGroup(name: "audio")
     end
 
 end

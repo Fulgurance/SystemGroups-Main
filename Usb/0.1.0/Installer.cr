@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 14 usb")
+        addGroup(name: "usb", gid: 14)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f usb")
+        deleteGroup(name: "usb")
     end
 
 end

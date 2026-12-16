@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 5 tty")
+        addGroup(name: "tty", gid: 5)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f tty")
+        deleteGroup(name: "tty")
     end
 
 end

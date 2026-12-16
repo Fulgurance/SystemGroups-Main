@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runGroupAddCommand("-fg 65534 nogroup")
+        addGroup(name: "nogroup", gid: 65534)
     end
 
     def uninstall
-        super
-
-        runGroupDelCommand("-f nogroup")
+        deleteGroup(name: "nogroup")
     end
 
 end
