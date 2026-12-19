@@ -12,8 +12,7 @@ WEBSITE
     https://github.com/Fulgurance/SystemGroups-Main/tree/master/Ism
 DEPENDENCIES
         @SystemBase-Main:SystemBase>=0.2.0(Pass2)
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
+GROUPS
+    name: ism
+    gid: securityId
+    system: true
