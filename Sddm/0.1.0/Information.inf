@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemGroups-Main/tree/master/Sddm
 DEPENDENCIES
-        @SystemGroups-Main:Video>=0.1.0
+    @SystemGroups-Main:Video>=0.1.0
 GROUPS
     name: sddm
     gid: 219
