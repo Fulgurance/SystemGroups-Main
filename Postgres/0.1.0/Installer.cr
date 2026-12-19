@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "postgres", gid: 41)
-    end
-
-    def uninstall
-        deleteGroup(name: "postgres")
-    end
+    Name = "postgres"
+    Gid = 41
 
 end

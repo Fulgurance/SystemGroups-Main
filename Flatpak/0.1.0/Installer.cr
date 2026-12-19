@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "flatpak", gid: 313)
-    end
-
-    def uninstall
-        deleteGroup(name: "flatpak")
-    end
+    Name = "flatpak"
+    Gid = 313
 
 end

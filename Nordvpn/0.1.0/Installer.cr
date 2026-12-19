@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "nordvpn", gid: 303)
-    end
-
-    def uninstall
-        deleteGroup(name: "nordvpn")
-    end
+    Name = "nordvpn"
+    Gid = 303
 
 end

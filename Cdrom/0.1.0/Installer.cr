@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "cdrom", gid: 15)
-    end
-
-    def uninstall
-        deleteGroup(name: "cdrom")
-    end
+    Name = "cdrom"
+    Gid = 15
 
 end

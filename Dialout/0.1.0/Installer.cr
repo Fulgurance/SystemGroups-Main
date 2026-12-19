@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "dialout", gid: 10)
-    end
-
-    def uninstall
-        deleteGroup(name: "dialout")
-    end
+    Name = "dialout"
+    Gid = 10
 
 end

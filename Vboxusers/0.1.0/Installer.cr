@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "vboxusers", gid: 304)
-    end
-
-    def uninstall
-        deleteGroup(name: "vboxusers")
-    end
+    Name = "vboxusers"
+    Gid = 304
 
 end

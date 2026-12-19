@@ -1,14 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-
-        addGroup(name: "floppy", gid: 7)
-    end
-
-    def uninstall
-        deleteGroup(name: "floppy")
-    end
+    Name = "floppy"
+    Gid = 7
 
 end

@@ -1,9 +1,7 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "ism", gid: securityId.to_u32, system: true)
-    end
+    Name = "ism"
+    Gid = SecurityId
+    System = true
 
 end

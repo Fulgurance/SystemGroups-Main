@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "utmp", gid: 13)
-    end
-
-    def uninstall
-        deleteGroup(name: "utmp")
-    end
+    Name = "utmp"
+    Gid = 13
 
 end

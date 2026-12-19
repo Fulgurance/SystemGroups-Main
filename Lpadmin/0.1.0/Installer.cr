@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "lpadmin", gid: 19)
-    end
-
-    def uninstall
-        deleteGroup(name: "lpadmin")
-    end
+    Name = "lpadmin"
+    Gid = 19
 
 end

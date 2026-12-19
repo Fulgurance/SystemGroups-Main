@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "messagebus", gid: 18)
-    end
-
-    def uninstall
-        deleteGroup(name: "messagebus")
-    end
+    Name = "messagebus"
+    Gid = 18
 
 end

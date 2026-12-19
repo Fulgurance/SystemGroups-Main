@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "dhcpcd", gid: 52)
-    end
-
-    def uninstall
-        deleteGroup(name: "dhcpcd")
-    end
+    Name = "dhcpcd"
+    Gid = 52
 
 end

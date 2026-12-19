@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "dnsmasq", gid: 275)
-    end
-
-    def uninstall
-        deleteGroup(name: "dnsmasq")
-    end
+    Name = "dnsmasq"
+    Gid = 275
 
 end

@@ -1,9 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "root", gid: 0)
-    end
+    Name = "root"
+    Gid = 0
 
 end

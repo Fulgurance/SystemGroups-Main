@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "kmem", gid: 3)
-    end
-
-    def uninstall
-        deleteGroup(name: "kmem")
-    end
+    Name = "kmem"
+    Gid = 3
 
 end

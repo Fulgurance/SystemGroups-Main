@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "wheel", gid: 97)
-    end
-
-    def uninstall
-        deleteGroup(name: "wheel")
-    end
+    Name = "wheel"
+    Gid = 97
 
 end

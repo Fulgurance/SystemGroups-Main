@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "polkitd", gid: 27)
-    end
-
-    def uninstall
-        deleteGroup(name: "polkitd")
-    end
+    Name = "polkitd"
+    Gid = 27
 
 end

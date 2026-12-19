@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "plugdev", gid: 272)
-    end
-
-    def uninstall
-        deleteGroup(name: "plugdev")
-    end
+    Name = "plugdev"
+    Gid = 272
 
 end

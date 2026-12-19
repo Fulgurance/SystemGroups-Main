@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "wireshark", gid: 62)
-    end
-
-    def uninstall
-        deleteGroup(name: "wireshark")
-    end
+    Name = "wireshark"
+    Gid = 62
 
 end

@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "usb", gid: 14)
-    end
-
-    def uninstall
-        deleteGroup(name: "usb")
-    end
+    Name = "usb"
+    Gid = 14
 
 end

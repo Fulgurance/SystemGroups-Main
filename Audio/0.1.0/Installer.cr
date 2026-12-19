@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "audio", gid: 11)
-    end
-
-    def uninstall
-        deleteGroup(name: "audio")
-    end
+    Name = "audio"
+    Gid = 11
 
 end

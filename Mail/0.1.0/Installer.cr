@@ -1,13 +1,6 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::GroupSoftware
 
-    def install
-        super
-
-        addGroup(name: "mail", gid: 34)
-    end
-
-    def uninstall
-        deleteGroup(name: "mail")
-    end
+    Name = "mail"
+    Gid = 34
 
 end
