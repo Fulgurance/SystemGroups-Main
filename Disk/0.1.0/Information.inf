@@ -1,5 +1,3 @@
-PORT
-    SystemGroups-Main
 NAME
     Disk
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Virtual installer to add disk system group
+    Defines the disk system group for assigning shared file permissions and access rights.
 WEBSITE
     https://github.com/Fulgurance/SystemGroups-Main/tree/master/Disk
 DEPENDENCIES

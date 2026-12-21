@@ -1,5 +1,3 @@
-PORT
-    SystemGroups-Main
 NAME
     Sshd
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Virtual installer to add sshd system group
+    Defines the sshd system group for assigning shared file permissions and access rights.
 WEBSITE
     https://github.com/Fulgurance/SystemGroups-Main/tree/master/Sshd
 DEPENDENCIES
