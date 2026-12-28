@@ -5,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Defines the ism system group for assigning shared file permissions and access rights.
+    Defines the private ism service group and the separate ism-admin management group.
 WEBSITE
     https://github.com/Fulgurance/SystemGroups-Main/tree/master/Ism
 DEPENDENCIES
@@ -13,4 +13,8 @@ DEPENDENCIES
 GROUPS
     name: ism
     gid: securityId
+    system: true
+
+    name: ism-admin
+    gid: adminGroupId
     system: true
